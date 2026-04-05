@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Shake</title>
+  <link rel="icon" href="./shake_icon.png">
+  <style>
+     body{
+
+      background-clip: content-box;
+      background: linear-gradient(40deg,rgb(239, 170, 170),rgb(167, 244, 167),rgb(167, 167, 235),rgb(224, 195, 195),rgb(243, 243, 159),rgb(232, 197, 132),rgb(237, 178, 237),rgb(232, 197, 132),rgb(167, 167, 235),rgb(243, 243, 159),rgb(167, 244, 167),rgb(239, 170, 170));
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      background-size: cover;
+      overflow-y: hidden;
+
+    }
+    .container {
+
+      width: 250px;
+      height: 150px;
+      background-color: oklch(82.704% 0.15979 128.945);
+      margin: 200px auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+      font-weight: bold;
+      border-radius: 30px;
+
+    }
+    
+  </style>
+</head>
+<body>
+
+<div class="container" id="box">Hover Me</div>
+
+<script>
+  var box = document.getElementById("box");
+
+box.onmouseover = function() {
+  box.style.position = "relative";
+  box.style.left = "10px";
+
+  setTimeout(function() {
+    box.style.left = "-10px";
+  }, 100);
+};
+
+box.onmouseout = function() {
+  box.style.left = "0px";
+};
+</script>
+
+</body>
+</html>
